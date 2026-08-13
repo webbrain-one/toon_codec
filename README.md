@@ -1,3 +1,5 @@
+
+
 # toon_codec
 
 [![Package Version](https://img.shields.io/hexpm/v/toon_codec)](https://hex.pm/packages/toon_codec)
@@ -291,8 +293,8 @@ gleam test
 
 ```sh
 # Clone the repository
-git clone https://github.com/axelbellec/toon.git
-cd toon
+git clone https://github.com/axelbellec/toon_codec.git
+cd toon_codec
 
 # Install dependencies
 gleam deps download
